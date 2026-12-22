@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254">
+<rect id="Panel" x="478" y="132" width="744" height="558" rx="34" fill="#021f47" fill-opacity="0.72" stroke="#5aa9d6" stroke-width="1.5"/>
+<rect id="Line - Under Headline" x="530" y="356" width="648" height="1.5" fill="#5f9cc4"/>
+<rect id="Line - Under Subline" x="530" y="415" width="648" height="1.5" fill="#7fd3f5"/>
+<rect id="Feature Divider" x="849" y="436" width="2" height="78" fill="#6fd2f8"/>
+<rect id="Apply Button" x="762" y="544" width="326" height="58" rx="29" fill="#e2f1ff"/>
+<path id="Apply Button Arrow" d="M1021 573 H1050 M1039 562 L1050 573 L1039 584" fill="none" stroke="#0b2a5e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="Line - Above Slots" x="680" y="617" width="485" height="1.5" fill="#7fc9f4"/>
+<rect id="Bottom Divider" x="641" y="1100" width="2" height="96" fill="#e8fbff"/>
+</svg>
